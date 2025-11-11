@@ -1,29 +1,23 @@
-num1 = float(input("Digite o primeiro número: "))
-num2 = float(input("Digite o segundo número: "))
+nº1 = float(input("Digite o primeiro numero : "))
+nº2 = float(input("Digite o segundo numero : "))
 
-print("--- Operações ---")
-print("1 - Soma")
-print("2 - Subtração")
-print("3 - Multiplicação")
-print("4 - Divisão")
+print("[1] Soma")
+print("[2] Subtração")
+print("[3] Multiplicação")
+print("[4] Divisão")
 
-op = int(input("Escolha a operação (1-4): "))
 
-match op:
+opcao = int(input("Digite a escolha : "))
+
+match opcao:
     case 1:
-        resultado = num1 + num2
-        print(num1, "+", num2, "=", resultado)
+        resultado = nº1 + nº2
     case 2:
-        resultado = num1 - num2
-        print(num1, "-", num2, "=", resultado)
+        resultado = nº1 - nº2
     case 3:
-        resultado = num1 * num2
-        print(num1, "*", num2, "=", resultado)
+        resultado = nº1 * nº2
     case 4:
-        if num2 == 0:
-            print("Erro: divisão por zero")
-        else:
-            resultado = num1 / num2
-            print(num1, "/", num2, "=", resultado)
-    case _:
-        print("Operação inválida")
+        resultado = nº1 / nº2
+
+print("A valor dos numeros foi de {}" .format(resultado))
+	
